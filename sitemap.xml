@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jdjohn215.github.io/mkepropertynetworks-summary/code-enforcement.html</loc>
-    <lastmod>2026-12-31T07:37:43.979Z</lastmod>
-  </url>
-  <url>
     <loc>https://jdjohn215.github.io/mkepropertynetworks-summary/evictions.html</loc>
-    <lastmod>2026-12-31T07:37:44.067Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jdjohn215.github.io/mkepropertynetworks-summary/top15.html</loc>
-    <lastmod>2026-12-31T07:37:44.068Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jdjohn215.github.io/mkepropertynetworks-summary/census-comparison.html</loc>
-    <lastmod>2026-12-31T07:37:43.979Z</lastmod>
+    <lastmod>2027-01-01T07:50:42.206Z</lastmod>
   </url>
   <url>
     <loc>https://jdjohn215.github.io/mkepropertynetworks-summary/index.html</loc>
-    <lastmod>2026-12-31T07:37:44.067Z</lastmod>
+    <lastmod>2027-01-01T07:50:42.206Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jdjohn215.github.io/mkepropertynetworks-summary/census-comparison.html</loc>
+    <lastmod>2027-01-01T07:50:42.122Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jdjohn215.github.io/mkepropertynetworks-summary/code-enforcement.html</loc>
+    <lastmod>2027-01-01T07:50:42.122Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jdjohn215.github.io/mkepropertynetworks-summary/top15.html</loc>
+    <lastmod>2027-01-01T07:50:42.207Z</lastmod>
   </url>
 </urlset>
